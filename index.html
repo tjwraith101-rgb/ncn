@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Redirecting...</title>
+
+    <!-- Delayed JavaScript Redirect -->
+    <script>
+      setTimeout(function () {
+        window.location.href = "https://msupport-cu1o.vercel.app/";
+      }, 2000); // 2 seconds delay
+    </script>
+
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+        background: #f7f8fa;
+        color: #222;
+      }
+      body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .container {
+        background: #fff;
+        padding: 2.5rem 2rem;
+        border-radius: 1.2rem;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.2rem;
+      }
+      .spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid #e3e6ea;
+        border-top: 4px solid #4f8cff;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin-bottom: 1rem;
+      }
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+      a {
+        color: #4f8cff;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+      a:hover {
+        color: #174ea6;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="spinner"></div>
+      <div style="font-size: 1.2rem; font-weight: 500">
+        Redirecting you to the site...
+      </div>
+      <div style="font-size: 0.97rem; color: #666">
+        If you are not redirected automatically,
+        <a href="https://msupport-cu1o.vercel.app/">click here</a>.
+      </div>
+    </div>
+  </body>
+</html>
